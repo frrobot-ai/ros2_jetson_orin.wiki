@@ -3,7 +3,7 @@
 ```bash
 sudo apt update
 
-sudo apt install ros-foxy-turtlesim
+sudo apt install ros-$ROS_DISTRO-turtlesim
 ```
 检查安装是否成功：
 ```bash
@@ -23,9 +23,24 @@ turtlesim turtlesim_node
 ```bash
 sudo apt update
 
-sudo apt install ~nros-foxy-rqt*
+sudo apt install ~nros-$ROS_DISTRO-rqt*
 ```
 运行rqt:
 ```bash
 rqt
 ```
+
+## rviz2安装
+安装：
+```bash
+sudo apt install ros-$ROS_DISTRO-rviz2
+```
+安装完成后运行：
+```bash
+source /opt/ros/$ROS_DISTRO/setup.bash
+
+rviz2
+```
+
+## gazebo安装
+[安装教程](https://classic.gazebosim.org/tutorials?tut=install_ubuntu&cat=install)
